@@ -1,0 +1,10 @@
+1: Random Quote generator
+2: Background color changer
+3: Love Calculator
+4: Income Tax calculator
+5: Digital Clock
+6: Count down timer
+7: Astrology
+8: Clicker
+9: To do list
+10: Quiz

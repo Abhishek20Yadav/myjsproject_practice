@@ -1,0 +1,38 @@
+
+const form=document.querySelector('form');
+
+form.addEventListener('submit',(e)=>{
+    e.preventDefault();
+   const income=document.getElementById('income');
+   const   amount=parseInt (income.value);
+   const result=document.querySelector('h2');
+
+   let total_tax=0;
+
+   if(amount <= 1200000){
+    total_tax=0;
+
+   }
+
+   else if(amount <= 1600000){
+    total_tax+=(amount-1200000) * 0.15 ;
+
+   }
+   else if (amount <=200000){
+    total_tax+=(amount - 1600000) * 0.2 + 60000;
+   }
+   else if(amount <= 2400000) {
+    total_tax+=(amount-200000) *0.25+ 60000 + 80000; 
+   }
+   else{
+    total_tax+=(amount-240000) *0.30+ 60000 + 80000 + 100000; 
+
+   }
+
+   result.textContent=(`Total tax : ${total_tax}`);
+   form.reset();
+   
+
+
+
+})
